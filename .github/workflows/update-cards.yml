@@ -20,7 +20,8 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&theme=radical&hide_border=true&hide_title=true&border_radius=25
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # STATS_TOKEN (PAT with repo + read:user) counts private work; falls back to public-only
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           # Keep the last good card instead of committing an error card
           fail_on_error: true
 
