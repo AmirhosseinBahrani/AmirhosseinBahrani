@@ -1,15 +1,15 @@
 
       <svg
         width="450"
-        height="165"
-        viewBox="0 0 450 165"
+        height="190"
+        viewBox="0 0 450 190"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
         <title id="titleId">Amirhossein Bahrani&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 10, Total Commits  (last year) : 175, Total PRs: 121, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 10, Total Contributions: 7057, Total Commits  (last year) : 176, Total PRs: 121, Total Issues: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 160.8621473150887;
+        stroke-dashoffset: 160.79075505285593;
       }
     }
   
@@ -130,7 +130,7 @@
         >
           
     <g data-testid="rank-circle"
-          transform="translate(365, 47.5)">
+          transform="translate(365, 60)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
         <circle class="rank-circle" cx="-10" cy="8" r="40" />
         <g class="rank-text">
@@ -156,16 +156,27 @@
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
       
+      <text class="stat  bold"  y="12.5">Total Contributions:</text>
+      <text
+        class="stat  bold"
+        x="204.01"
+        y="12.5"
+        data-testid="contributions"
+      >7.1k</text>
+    </g>
+  </g><g transform="translate(0, 50)">
+    <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
+      
       <text class="stat  bold"  y="12.5">Total Commits (last year):</text>
       <text
         class="stat  bold"
         x="204.01"
         y="12.5"
         data-testid="commits"
-      >175</text>
+      >176</text>
     </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
+  </g><g transform="translate(0, 75)">
+    <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
       
       <text class="stat  bold"  y="12.5">Total PRs:</text>
       <text
@@ -175,8 +186,8 @@
         data-testid="prs"
       >121</text>
     </g>
-  </g><g transform="translate(0, 75)">
-    <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
+  </g><g transform="translate(0, 100)">
+    <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
       
       <text class="stat  bold"  y="12.5">Total Issues:</text>
       <text
@@ -186,8 +197,8 @@
         data-testid="issues"
       >0</text>
     </g>
-  </g><g transform="translate(0, 100)">
-    <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
+  </g><g transform="translate(0, 125)">
+    <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
       
       <text class="stat  bold"  y="12.5">Contributed to (last year):</text>
       <text
