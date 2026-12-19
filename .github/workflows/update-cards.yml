@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&theme=radical&hide_border=true&hide_title=true&border_radius=25
