@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="262" viewBox="0 0 800 262" role="img" aria-labelledby="t d">
+  <title id="t">whoami</title>
+  <desc id="d">Amirhossein Bahrani, Go and Rust engineer. Focus: backend and blockchain infrastructure, agent tooling. Languages: Go, Rust, TypeScript, Solidity, Swift.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; }
+    .p { fill: #3fb950; } .c { fill: #e6edf3; } .o { fill: #a9fef7; } .h { fill: #fe428e; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="799" height="261" rx="10" fill="#010409" stroke="#30363d"/>
+  <line x1="1" y1="37" x2="799" y2="37" stroke="#21262d"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="19" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="19" r="6" fill="#28c840"/>
+  <text x="22" y="72" xml:space="preserve"><tspan class="p">~ $</tspan><tspan class="c"> whoami</tspan></text>
+  <text x="22" y="96" class="o">Amirhossein Bahrani, Go and Rust engineer</text>
+  <text x="22" y="128" xml:space="preserve"><tspan class="p">~ $</tspan><tspan class="c"> cat focus.txt</tspan></text>
+  <text x="22" y="152" class="o">backend and blockchain infrastructure, agent tooling</text>
+  <text x="22" y="184" xml:space="preserve"><tspan class="p">~ $</tspan><tspan class="c"> cat languages.txt</tspan></text>
+  <text x="22" y="208" class="h" xml:space="preserve">Go    Rust    TypeScript    Solidity    Swift</text>
+  <text x="22" y="240" class="p">~ $</text>
+  <rect class="cursor" x="58" y="227" width="9" height="16" fill="#e6edf3"/>
+</svg>

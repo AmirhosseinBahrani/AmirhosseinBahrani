@@ -2,7 +2,7 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "0 0 * * *" # daily at 00:00 UTC
+    - cron: "0 */6 * * *" # every 6 hours, keeps the streak current
   workflow_dispatch:
 
 permissions:
@@ -14,16 +14,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&theme=radical&hide_border=true&hide_title=true&border_radius=25&show=contributions
-          path: profile/stats.svg
-          # STATS_TOKEN (PAT with repo + read:user) counts private work; falls back to public-only
-          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          # Keep the last good card instead of committing an error card
-          fail_on_error: true
+      # Reads the public contribution calendar. With "Include private
+      # contributions on my profile" on, private work is counted (numbers only),
+      # so the built-in token is enough.
+      - name: Generate contribution graph and streak cards
+        run: python3 scripts/activity.py
+        env:
+          PROFILE_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
